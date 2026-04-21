@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake Player",
+  "description": "A dark neon stylized web app combining a music player with an arcade Snake game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
